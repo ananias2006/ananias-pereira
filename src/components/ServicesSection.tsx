@@ -32,8 +32,8 @@ const SERVICES: ServiceItem[] = [
       'Um ambiente acolhedor para seu pet descansar e receber todo o cuidado necessário.',
     mediaType: 'image',
     mediaSrc: MEDIA_ASSETS.serviceHospedagemSuite,
-    mediaAlt: 'Suíte aconchegante da Hospedagem Pet no Espoleta Pet Hotel',
-    accentColor: '#F8BE2C',
+    mediaAlt: 'Suíte aconchegante da Hospedagem Pet na Dogtopia',
+    accentColor: '#E8B888',
     organicRadius: 'rounded-[3rem_1.5rem_3.5rem_1.75rem]',
   },
   {
@@ -45,8 +45,8 @@ const SERVICES: ServiceItem[] = [
       'Diversão, socialização, atividades e acompanhamento durante o dia.',
     mediaType: 'image',
     mediaSrc: MEDIA_ASSETS.serviceDaycareSocial,
-    mediaAlt: 'Cães brincando ao ar livre no Day Care do Espoleta Pet Hotel',
-    accentColor: '#24C4BE',
+    mediaAlt: 'Cães brincando ao ar livre no Day Care da Dogtopia',
+    accentColor: '#D6A06E',
     organicRadius: 'rounded-[1.75rem_3.5rem_1.5rem_3rem]',
   },
   {
@@ -58,8 +58,8 @@ const SERVICES: ServiceItem[] = [
       'Atividades educativas para estimular o desenvolvimento e o comportamento.',
     mediaType: 'image',
     mediaSrc: MEDIA_ASSETS.serviceAdestramento,
-    mediaAlt: 'Sessão de adestramento positivo no jardim do Espoleta Pet Hotel',
-    accentColor: '#F8BE2C',
+    mediaAlt: 'Sessão de adestramento positivo no jardim da Dogtopia',
+    accentColor: '#E8B888',
     organicRadius: 'rounded-[2.75rem_1.5rem_3rem_2.25rem]',
   },
 ];
@@ -68,15 +68,15 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({ onOpenWhatsApp
   return (
     <section
       id="servicos"
-      className="relative bg-[#27104E] text-[#FAF7F2] pt-14 sm:pt-20 pb-28 sm:pb-36 overflow-hidden"
+      className="relative bg-[#5E3924] text-[#FAF4EC] pt-14 sm:pt-20 pb-28 sm:pb-36 overflow-hidden"
     >
       {/* Subtle organic radial glow accents */}
       <div
-        className="absolute top-32 -left-32 w-96 h-96 rounded-full bg-[#19A8A4]/12 blur-3xl pointer-events-none"
+        className="absolute top-32 -left-32 w-96 h-96 rounded-full bg-[#D6A06E]/15 blur-3xl pointer-events-none"
         aria-hidden="true"
       />
       <div
-        className="absolute bottom-40 -right-32 w-96 h-96 rounded-full bg-[#EE5B4E]/12 blur-3xl pointer-events-none"
+        className="absolute bottom-40 -right-32 w-96 h-96 rounded-full bg-[#A56644]/20 blur-3xl pointer-events-none"
         aria-hidden="true"
       />
 
@@ -89,14 +89,14 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({ onOpenWhatsApp
           transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
           className="text-center max-w-2xl mx-auto mb-16 sm:mb-24 space-y-4"
         >
-          <div className="inline-flex items-center justify-center gap-2 text-sm font-semibold tracking-wide text-[#F8BE2C]">
+          <div className="inline-flex items-center justify-center gap-2 text-sm font-semibold tracking-wide text-[#E8B888]">
             <span>Nossos Serviços</span>
-            <Heart className="w-4 h-4 fill-[#EE5B4E] text-[#EE5B4E]" />
+            <Heart className="w-4 h-4 fill-[#D6A06E]/30 text-[#E8B888]" />
           </div>
-          <h2 className="font-display font-bold text-3xl sm:text-4xl lg:text-[2.75rem] leading-[1.12] text-[#FAF7F2]">
-            Tudo o que <span className="text-[#F8BE2C]">seu pet</span> precisa em um só lugar
+          <h2 className="font-display font-bold text-3xl sm:text-4xl lg:text-[2.75rem] leading-[1.12] text-[#FAF4EC]">
+            Tudo o que <span className="text-[#E8B888]">seu pet</span> precisa em um só lugar
           </h2>
-          <p className="text-base sm:text-lg text-[#FAF7F2]/75 leading-relaxed">
+          <p className="text-base sm:text-lg text-[#FAF4EC]/80 leading-relaxed">
             Experiências pensadas com respeito ao ritmo, à alegria e ao conforto de cada hóspede.
           </p>
         </motion.div>
@@ -105,7 +105,6 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({ onOpenWhatsApp
         <div className="space-y-16 sm:space-y-24">
           {SERVICES.map((service, idx) => {
             const isReversed = idx % 2 === 1;
-            const isPoolVideo = service.mediaType === 'video';
 
             return (
               <motion.article
@@ -123,11 +122,7 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({ onOpenWhatsApp
                   }`}
                 >
                   <div
-                    className={`relative overflow-hidden ${service.organicRadius} shadow-2xl bg-[#1B0938] group ${
-                      isPoolVideo
-                        ? 'max-w-md mx-auto lg:max-w-lg aspect-[4/5]'
-                        : 'aspect-[16/11] sm:aspect-[4/3]'
-                    }`}
+                    className={`relative overflow-hidden ${service.organicRadius} shadow-2xl bg-[#3E2416] group aspect-[16/11] sm:aspect-[4/3]`}
                   >
                     {service.mediaType === 'video' ? (
                       <video
@@ -150,7 +145,7 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({ onOpenWhatsApp
                     )}
                     {/* Subtle integrated vignette */}
                     <div
-                      className="absolute inset-0 bg-gradient-to-t from-[#27104E]/45 via-transparent to-transparent pointer-events-none"
+                      className="absolute inset-0 bg-gradient-to-t from-[#3E2416]/45 via-transparent to-transparent pointer-events-none"
                       aria-hidden="true"
                     />
                   </div>
@@ -162,7 +157,7 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({ onOpenWhatsApp
                     isReversed ? 'lg:order-1 lg:pr-4' : 'lg:order-2 lg:pl-4'
                   }`}
                 >
-                  <div className="flex items-center gap-3 text-sm font-semibold tracking-wide text-[#FAF7F2]/75">
+                  <div className="flex items-center gap-3 text-sm font-semibold tracking-wide text-[#FAF4EC]/75">
                     <span
                       className="font-display text-lg font-bold tabular-nums"
                       style={{ color: service.accentColor }}
@@ -173,11 +168,11 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({ onOpenWhatsApp
                     <span>{service.subtitle}</span>
                   </div>
 
-                  <h3 className="font-display font-bold text-2xl sm:text-3xl lg:text-[2.125rem] leading-tight text-[#FAF7F2]">
+                  <h3 className="font-display font-bold text-2xl sm:text-3xl lg:text-[2.125rem] leading-tight text-[#FAF4EC]">
                     {service.title}
                   </h3>
 
-                  <p className="text-base sm:text-lg text-[#FAF7F2]/80 leading-relaxed max-w-[44ch]">
+                  <p className="text-base sm:text-lg text-[#FAF4EC]/85 leading-relaxed max-w-[44ch]">
                     {service.description}
                   </p>
 
@@ -185,10 +180,10 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({ onOpenWhatsApp
                     <button
                       type="button"
                       onClick={() => onOpenWhatsApp(service.title)}
-                      className="group inline-flex items-center gap-2.5 text-sm sm:text-base font-semibold text-[#F8BE2C] hover:text-white transition-colors duration-150 cursor-pointer py-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F8BE2C] rounded-lg"
+                      className="group inline-flex items-center gap-2.5 text-sm sm:text-base font-semibold text-[#E8B888] hover:text-white transition-colors duration-150 cursor-pointer py-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E8B888] rounded-lg"
                     >
                       <span>Consultar sobre {service.title}</span>
-                      <span className="inline-flex items-center justify-center w-8 h-8 rounded-full bg-white/10 group-hover:bg-[#EE5B4E] text-white transition-colors duration-150">
+                      <span className="inline-flex items-center justify-center w-8 h-8 rounded-full bg-white/10 group-hover:bg-[#A56644] text-white transition-colors duration-150">
                         <ArrowUpRight className="w-4 h-4 transition-transform duration-150 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                       </span>
                     </button>
@@ -202,7 +197,7 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({ onOpenWhatsApp
 
       {/* Organic Wave into Nosso Espaço */}
       <div className="absolute -bottom-[1px] left-0 right-0 pointer-events-none">
-        <WaveDivider fill="#FAF7F2" />
+        <WaveDivider fill="#FAF4EC" />
       </div>
     </section>
   );

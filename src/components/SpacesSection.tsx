@@ -50,7 +50,7 @@ const SPACES: SpaceGalleryItem[] = [
     id: 'descanso',
     category: 'Áreas de descanso',
     title: 'Spa & Bem-Estar',
-    description: 'Momentos tranquilos de higiene, relaxamento e pausa entre as atividades recreativas.',
+    description: 'Momentos tranquilos de cuidado, relaxamento e pausa entre as atividades recreativas.',
     type: 'image',
     src: MEDIA_ASSETS.serviceBanhoTosa,
     spanClass: 'lg:col-span-4 aspect-[4/3] lg:aspect-[4/4]',
@@ -70,7 +70,7 @@ export const SpacesSection: React.FC<SpacesSectionProps> = ({ onOpenWhatsApp }) 
   const [selectedItem, setSelectedItem] = useState<SpaceGalleryItem | null>(null);
 
   return (
-    <section id="espaco" className="relative bg-[#FAF7F2] text-[#231142] pt-14 sm:pt-20 pb-20 sm:pb-28">
+    <section id="espaco" className="relative bg-[#FAF4EC] text-[#2E1B12] pt-14 sm:pt-20 pb-20 sm:pb-28">
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         {/* Header */}
         <motion.div
@@ -80,15 +80,15 @@ export const SpacesSection: React.FC<SpacesSectionProps> = ({ onOpenWhatsApp }) 
           transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
           className="text-center max-w-2xl mx-auto mb-14 sm:mb-18 space-y-4"
         >
-          <div className="inline-flex items-center justify-center gap-2 text-sm font-semibold tracking-wide text-[#EE5B4E]">
+          <div className="inline-flex items-center justify-center gap-2 text-sm font-semibold tracking-wide text-[#A56644]">
             <span>Nosso Espaço</span>
-            <Heart className="w-4 h-4 fill-[#EE5B4E]/20 text-[#EE5B4E]" />
+            <Heart className="w-4 h-4 fill-[#A56644]/20 text-[#A56644]" />
           </div>
-          <h2 className="font-display font-bold text-3xl sm:text-4xl lg:text-[2.75rem] leading-[1.12] text-[#231142]">
-            Conforto, segurança e <span className="text-[#EE5B4E]">diversão!</span>
+          <h2 className="font-display font-bold text-3xl sm:text-4xl lg:text-[2.75rem] leading-[1.12] text-[#2E1B12]">
+            Conforto, segurança e <span className="text-[#A56644]">diversão!</span>
           </h2>
-          <p className="text-base sm:text-lg text-[#5A4A75] leading-relaxed">
-            Cada ambiente do Espoleta Pet Hotel foi planejado para oferecer liberdade segura, descanso sereno
+          <p className="text-base sm:text-lg text-[#6D5141] leading-relaxed">
+            Cada ambiente da Dogtopia foi planejado para oferecer liberdade segura, descanso sereno
             e momentos inesquecíveis.
           </p>
         </motion.div>
@@ -107,7 +107,7 @@ export const SpacesSection: React.FC<SpacesSectionProps> = ({ onOpenWhatsApp }) 
               <button
                 type="button"
                 onClick={() => setSelectedItem(space)}
-                className="w-full h-full block text-left relative overflow-hidden rounded-[2rem] bg-[#27104E] shadow-md cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#EE5B4E]"
+                className="w-full h-full block text-left relative overflow-hidden rounded-[2rem] bg-[#5E3924] shadow-md cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#A56644]"
                 aria-label={`Ampliar foto de ${space.title}`}
               >
                 {space.type === 'video' ? (
@@ -131,7 +131,7 @@ export const SpacesSection: React.FC<SpacesSectionProps> = ({ onOpenWhatsApp }) 
 
                 {/* Measured Contrast Scrim */}
                 <div
-                  className="absolute inset-0 bg-gradient-to-t from-[#1B0938]/92 via-[#1B0938]/30 to-transparent transition-opacity duration-300"
+                  className="absolute inset-0 bg-gradient-to-t from-[#3E2416]/90 via-[#3E2416]/25 to-transparent transition-opacity duration-300"
                   aria-hidden="true"
                 />
 
@@ -145,7 +145,7 @@ export const SpacesSection: React.FC<SpacesSectionProps> = ({ onOpenWhatsApp }) 
 
                 {/* Caption */}
                 <div className="absolute inset-x-0 bottom-0 p-6 sm:p-7">
-                  <span className="block text-xs sm:text-sm font-medium text-[#F8BE2C] mb-1">
+                  <span className="block text-xs sm:text-sm font-medium text-[#E8B888] mb-1">
                     {space.category}
                   </span>
                   <h3 className="font-display font-bold text-xl sm:text-2xl text-white mb-1.5">
@@ -165,7 +165,7 @@ export const SpacesSection: React.FC<SpacesSectionProps> = ({ onOpenWhatsApp }) 
           <button
             type="button"
             onClick={() => onOpenWhatsApp('Conhecer o Espaço')}
-            className="inline-flex items-center gap-3 px-8 py-4 bg-[#EE5B4E] hover:bg-[#DC483B] text-white font-semibold text-sm sm:text-base rounded-full shadow-md transition-all duration-200 hover:scale-[1.02] active:scale-[0.98] cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#27104E]"
+            className="inline-flex items-center gap-3 px-8 py-4 bg-[#A56644] hover:bg-[#8F5334] text-white font-semibold text-sm sm:text-base rounded-full shadow-md transition-all duration-200 hover:scale-[1.02] active:scale-[0.98] cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#5E3924]"
           >
             <span>Agendar Visita ao Nosso Espaço</span>
             <ArrowRight className="w-4 h-4" />
@@ -181,7 +181,7 @@ export const SpacesSection: React.FC<SpacesSectionProps> = ({ onOpenWhatsApp }) 
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.2 }}
-            className="fixed inset-0 z-50 bg-[#1B0938]/90 backdrop-blur-sm flex items-center justify-center p-4 sm:p-6"
+            className="fixed inset-0 z-50 bg-[#3E2416]/90 backdrop-blur-sm flex items-center justify-center p-4 sm:p-6"
             onClick={() => setSelectedItem(null)}
             role="dialog"
             aria-modal="true"
@@ -193,18 +193,18 @@ export const SpacesSection: React.FC<SpacesSectionProps> = ({ onOpenWhatsApp }) 
               exit={{ opacity: 0, scale: 0.95 }}
               transition={{ duration: 0.25, ease: [0.16, 1, 0.3, 1] }}
               onClick={(e) => e.stopPropagation()}
-              className="relative max-w-4xl w-full bg-[#27104E] rounded-[2rem] overflow-hidden shadow-2xl border border-white/10"
+              className="relative max-w-4xl w-full bg-[#5E3924] rounded-[2rem] overflow-hidden shadow-2xl border border-white/15"
             >
               <button
                 type="button"
                 onClick={() => setSelectedItem(null)}
                 aria-label="Fechar visualização"
-                className="absolute top-4 right-4 z-20 w-11 h-11 rounded-full bg-[#1B0938]/80 hover:bg-[#EE5B4E] text-white flex items-center justify-center transition-colors cursor-pointer"
+                className="absolute top-4 right-4 z-20 w-11 h-11 rounded-full bg-[#3E2416]/85 hover:bg-[#A56644] text-white flex items-center justify-center transition-colors cursor-pointer"
               >
                 <X className="w-5 h-5" />
               </button>
 
-              <div className="aspect-[16/10] max-h-[68vh] w-full bg-[#1B0938]">
+              <div className="aspect-[16/10] max-h-[68vh] w-full bg-[#3E2416]">
                 {selectedItem.type === 'video' ? (
                   <video
                     src={selectedItem.src}
@@ -225,11 +225,11 @@ export const SpacesSection: React.FC<SpacesSectionProps> = ({ onOpenWhatsApp }) 
                 )}
               </div>
 
-              <div className="p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-[#27104E] text-[#FAF7F2]">
+              <div className="p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-[#5E3924] text-[#FAF4EC]">
                 <div>
-                  <span className="text-xs font-semibold text-[#F8BE2C]">{selectedItem.category}</span>
+                  <span className="text-xs font-semibold text-[#E8B888]">{selectedItem.category}</span>
                   <h3 className="font-display font-bold text-2xl mt-0.5">{selectedItem.title}</h3>
-                  <p className="text-sm sm:text-base text-[#FAF7F2]/80 mt-1 max-w-[55ch]">
+                  <p className="text-sm sm:text-base text-[#FAF4EC]/80 mt-1 max-w-[55ch]">
                     {selectedItem.description}
                   </p>
                 </div>
@@ -240,7 +240,7 @@ export const SpacesSection: React.FC<SpacesSectionProps> = ({ onOpenWhatsApp }) 
                     setSelectedItem(null);
                     onOpenWhatsApp(`Conhecer: ${title}`);
                   }}
-                  className="shrink-0 px-6 py-3 rounded-full bg-[#EE5B4E] hover:bg-[#DC483B] text-white text-sm font-semibold transition-colors cursor-pointer whitespace-nowrap"
+                  className="shrink-0 px-6 py-3 rounded-full bg-[#A56644] hover:bg-[#8F5334] text-white text-sm font-semibold transition-colors cursor-pointer whitespace-nowrap"
                 >
                   Falar no WhatsApp
                 </button>

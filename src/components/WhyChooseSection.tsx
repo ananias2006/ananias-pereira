@@ -25,7 +25,7 @@ const DIFFERENTIALS = [
     icon: Trees,
     title: 'Espaços preparados para os pets',
     description:
-      'Pisos seguros, áreas sombreadas, piscina recreativa e suítes pensadas exclusivamente para o conforto animal.',
+      'Pisos seguros, áreas sombreadas e suítes pensadas exclusivamente para o conforto animal.',
   },
   {
     icon: HeartHandshake,
@@ -43,7 +43,7 @@ const DIFFERENTIALS = [
 
 export const WhyChooseSection: React.FC = () => {
   return (
-    <section className="relative bg-[#F2ECE3]/75 text-[#231142] py-20 sm:py-28">
+    <section className="relative bg-[#EFE0D0]/70 text-[#2E1B12] py-20 sm:py-28">
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -52,12 +52,12 @@ export const WhyChooseSection: React.FC = () => {
           transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
           className="max-w-3xl mb-14 sm:mb-18 space-y-3"
         >
-          <span className="inline-block text-sm font-semibold tracking-wide text-[#19A8A4]">
-            Por que escolher o Espoleta Pet Hotel?
+          <span className="inline-block text-sm font-semibold tracking-wide text-[#A56644]">
+            Por que escolher a Dogtopia?
           </span>
-          <h2 className="font-display font-bold text-3xl sm:text-4xl lg:text-[2.75rem] leading-[1.12] text-[#231142]">
+          <h2 className="font-display font-bold text-3xl sm:text-4xl lg:text-[2.75rem] leading-[1.12] text-[#2E1B12]">
             Mais que cuidado.{' '}
-            <span className="text-[#EE5B4E]">Uma segunda casa para seu pet.</span>
+            <span className="text-[#A56644]">Uma segunda casa para seu pet.</span>
           </h2>
         </motion.div>
 
@@ -71,15 +71,15 @@ export const WhyChooseSection: React.FC = () => {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.2 }}
                 transition={{ duration: 0.45, delay: idx * 0.06, ease: [0.16, 1, 0.3, 1] }}
-                className="group flex flex-col items-start pt-6 border-t border-[#231142]/12"
+                className="group flex flex-col items-start pt-6 border-t border-[#2E1B12]/12"
               >
-                <div className="w-12 h-12 rounded-2xl bg-[#27104E] text-[#F8BE2C] flex items-center justify-center mb-5 transition-transform duration-200 group-hover:-translate-y-1 group-hover:bg-[#EE5B4E] group-hover:text-white">
+                <div className="w-12 h-12 rounded-2xl bg-[#5E3924] text-[#E8B888] flex items-center justify-center mb-5 transition-transform duration-200 group-hover:-translate-y-1 group-hover:bg-[#A56644] group-hover:text-white">
                   <Icon className="w-6 h-6" strokeWidth={1.7} />
                 </div>
-                <h3 className="font-display font-bold text-xl text-[#231142] mb-2">
+                <h3 className="font-display font-bold text-xl text-[#2E1B12] mb-2">
                   {item.title}
                 </h3>
-                <p className="text-sm sm:text-base text-[#5A4A75] leading-relaxed">
+                <p className="text-sm sm:text-base text-[#6D5141] leading-relaxed">
                   {item.description}
                 </p>
               </motion.div>

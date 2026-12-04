@@ -13,7 +13,7 @@ export const WaveDivider: React.FC<WaveDividerProps> = ({
   flip = false,
   className = '',
   accentLayer = false,
-  accentColor = '#F8BE2C',
+  accentColor = '#D6A06E',
 }) => {
   return (
     <div

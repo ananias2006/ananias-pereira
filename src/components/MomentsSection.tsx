@@ -45,7 +45,7 @@ export const MomentsSection: React.FC = () => {
   return (
     <section
       id="momentos"
-      className="relative bg-[#FAF7F2] text-[#231142] pt-16 sm:pt-24 pb-28 sm:pb-36 overflow-hidden"
+      className="relative bg-[#FAF4EC] text-[#2E1B12] pt-16 sm:pt-24 pb-28 sm:pb-36 overflow-hidden"
     >
       <div className="max-w-7xl mx-auto px-6 lg:px-8 mb-10 sm:mb-14 flex flex-col sm:flex-row sm:items-end justify-between gap-6">
         <motion.div
@@ -55,22 +55,22 @@ export const MomentsSection: React.FC = () => {
           transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
           className="space-y-3 max-w-2xl"
         >
-          <div className="inline-flex items-center gap-2 text-sm font-semibold tracking-wide text-[#EE5B4E]">
+          <div className="inline-flex items-center gap-2 text-sm font-semibold tracking-wide text-[#A56644]">
             <span>Momentos Especiais</span>
-            <Heart className="w-4 h-4 fill-[#EE5B4E]/20 text-[#EE5B4E]" />
+            <Heart className="w-4 h-4 fill-[#A56644]/20 text-[#A56644]" />
           </div>
-          <h2 className="font-display font-bold text-3xl sm:text-4xl lg:text-[2.75rem] leading-[1.12] text-[#231142]">
-            Felicidade que <span className="text-[#EE5B4E]">dá vontade de guardar.</span>
+          <h2 className="font-display font-bold text-3xl sm:text-4xl lg:text-[2.75rem] leading-[1.12] text-[#2E1B12]">
+            Felicidade que <span className="text-[#A56644]">dá vontade de guardar.</span>
           </h2>
         </motion.div>
 
         <button
           type="button"
           onClick={() => setIsPaused((prev) => !prev)}
-          className="self-start sm:self-auto inline-flex items-center gap-2 px-4 py-2.5 rounded-full border border-[#231142]/15 bg-white/80 hover:bg-white text-sm font-medium text-[#231142] transition-colors cursor-pointer whitespace-nowrap"
+          className="self-start sm:self-auto inline-flex items-center gap-2 px-4 py-2.5 rounded-full border border-[#2E1B12]/15 bg-white/80 hover:bg-white text-sm font-medium text-[#2E1B12] transition-colors cursor-pointer whitespace-nowrap"
           aria-pressed={isPaused}
         >
-          {isPaused ? <Play className="w-4 h-4 text-[#EE5B4E]" /> : <Pause className="w-4 h-4 text-[#27104E]" />}
+          {isPaused ? <Play className="w-4 h-4 text-[#A56644]" /> : <Pause className="w-4 h-4 text-[#5E3924]" />}
           <span>{isPaused ? 'Retomar galeria' : 'Pausar galeria'}</span>
         </button>
       </div>
@@ -81,7 +81,7 @@ export const MomentsSection: React.FC = () => {
           {trackItems.map((item, idx) => (
             <figure
               key={`${item.id}-${idx}`}
-              className={`${item.aspect} relative shrink-0 rounded-[2.25rem] overflow-hidden shadow-lg bg-[#27104E] group`}
+              className={`${item.aspect} relative shrink-0 rounded-[2.25rem] overflow-hidden shadow-lg bg-[#5E3924] group`}
             >
               {item.type === 'video' ? (
                 <video
@@ -102,7 +102,7 @@ export const MomentsSection: React.FC = () => {
                 />
               )}
               <div
-                className="absolute inset-0 bg-gradient-to-t from-[#1B0938]/88 via-transparent to-transparent opacity-90"
+                className="absolute inset-0 bg-gradient-to-t from-[#3E2416]/88 via-transparent to-transparent opacity-90"
                 aria-hidden="true"
               />
               <figcaption className="absolute bottom-0 inset-x-0 p-5 sm:p-6 text-white text-sm sm:text-base font-medium leading-snug">
@@ -115,7 +115,7 @@ export const MomentsSection: React.FC = () => {
 
       {/* Wave into Depoimentos */}
       <div className="absolute -bottom-[1px] left-0 right-0 pointer-events-none">
-        <WaveDivider fill="#27104E" />
+        <WaveDivider fill="#5E3924" />
       </div>
     </section>
   );

@@ -24,7 +24,7 @@ export default function App() {
 
   return (
     <MotionConfig reducedMotion="user">
-      <div className="min-h-screen w-full overflow-x-clip bg-[#FAF7F2] text-[#231142]">
+      <div className="min-h-screen w-full overflow-x-clip bg-[#FAF4EC] text-[#2E1B12]">
         {/* Discreet scroll-activated navigation bar (never covers initial hero fold) */}
         <Navbar onOpenWhatsApp={handleOpenWhatsApp} />
 
