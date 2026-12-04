@@ -19,11 +19,11 @@ export const SmartMedia: React.FC<SmartMediaProps> = ({
   if (hasError) {
     return (
       <div
-        className={`flex flex-col items-center justify-center gap-3 bg-gradient-to-br from-[#0B2F3D] to-[#144B5E] text-[#FAF5EC] p-6 text-center ${containerClassName}`}
+        className={`flex flex-col items-center justify-center gap-3 bg-gradient-to-br from-[#27104E] to-[#3A1970] text-[#FAF7F2] p-6 text-center ${containerClassName}`}
         role="img"
         aria-label={alt}
       >
-        <PawPrint className="w-10 h-10 text-[#F5C33B] opacity-80" strokeWidth={1.6} />
+        <PawPrint className="w-10 h-10 text-[#F8BE2C] opacity-80" strokeWidth={1.6} />
         <span className="text-sm font-medium max-w-[22ch] opacity-90">{alt}</span>
       </div>
     );

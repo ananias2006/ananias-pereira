@@ -42,23 +42,23 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenWhatsApp }) => {
       }`}
       aria-hidden={!visible}
     >
-      <div className="bg-[#0B2F3D]/95 backdrop-blur-md border-b border-white/10 shadow-lg">
+      <div className="bg-[#27104E]/95 backdrop-blur-md border-b border-white/10 shadow-lg">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-[72px] flex items-center justify-between gap-8">
           {/* Zone 1: Single-line Brand Wordmark */}
           <a
             href="#inicio"
-            className="flex items-center gap-3 whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F5C33B] rounded-lg py-1"
+            className="flex items-center gap-3 whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F8BE2C] rounded-lg py-1"
             tabIndex={visible ? 0 : -1}
           >
-            <AldeiaLogoEmblem size={38} />
-            <span className="font-display font-bold text-lg sm:text-xl tracking-tight text-[#FAF5EC] whitespace-nowrap shrink-0">
-              Aldeia Pet
+            <AldeiaLogoEmblem size={40} />
+            <span className="font-display font-bold text-lg sm:text-xl tracking-tight text-[#FAF7F2] whitespace-nowrap shrink-0">
+              Espoleta Pet Hotel
             </span>
           </a>
 
           {/* Zone 2: 5 concise single-line navigation links */}
           <nav
-            className="hidden lg:flex items-center gap-7 text-sm font-medium text-[#FAF5EC]/85"
+            className="hidden lg:flex items-center gap-7 text-sm font-medium text-[#FAF7F2]/85"
             aria-label="Navegação principal"
           >
             {NAV_LINKS.map((link) => (
@@ -66,7 +66,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenWhatsApp }) => {
                 key={link.href}
                 href={link.href}
                 tabIndex={visible ? 0 : -1}
-                className="relative py-1 whitespace-nowrap shrink-0 hover:text-[#F5C33B] transition-colors duration-150 after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-0 after:h-[2px] after:bg-[#EA5948] hover:after:w-full after:transition-all after:duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F5C33B] rounded"
+                className="relative py-1 whitespace-nowrap shrink-0 hover:text-[#F8BE2C] transition-colors duration-150 after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-0 after:h-[2px] after:bg-[#19A8A4] hover:after:w-full after:transition-all after:duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F8BE2C] rounded"
               >
                 {link.label}
               </a>
@@ -79,7 +79,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenWhatsApp }) => {
               type="button"
               onClick={() => onOpenWhatsApp()}
               tabIndex={visible ? 0 : -1}
-              className="hidden sm:inline-flex items-center justify-center px-5 py-2.5 text-sm font-semibold text-white bg-[#EA5948] hover:bg-[#D84736] rounded-full shadow-sm transition-all duration-150 hover:scale-[1.02] active:scale-[0.98] whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F5C33B]"
+              className="hidden sm:inline-flex items-center justify-center px-5 py-2.5 text-sm font-semibold text-white bg-[#EE5B4E] hover:bg-[#DC483B] rounded-full shadow-sm transition-all duration-150 hover:scale-[1.02] active:scale-[0.98] whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F8BE2C]"
             >
               Agendar Agora
             </button>
@@ -90,7 +90,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenWhatsApp }) => {
               tabIndex={visible ? 0 : -1}
               aria-label={mobileOpen ? 'Fechar menu' : 'Abrir menu'}
               aria-expanded={mobileOpen}
-              className="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-xl text-[#FAF5EC] hover:bg-white/10 transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F5C33B]"
+              className="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-xl text-[#FAF7F2] hover:bg-white/10 transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F8BE2C]"
             >
               {mobileOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
             </button>
@@ -99,14 +99,14 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenWhatsApp }) => {
 
         {/* Mobile Dropdown Navigation */}
         {mobileOpen && visible && (
-          <div className="lg:hidden bg-[#082531] border-t border-white/10 px-4 py-4">
+          <div className="lg:hidden bg-[#1B0938] border-t border-white/10 px-4 py-4">
             <nav className="flex flex-col gap-1" aria-label="Menu móvel">
               {NAV_LINKS.map((link) => (
                 <a
                   key={link.href}
                   href={link.href}
                   onClick={() => setMobileOpen(false)}
-                  className="px-4 py-3 text-base font-medium text-[#FAF5EC]/90 hover:text-[#F5C33B] hover:bg-white/5 rounded-xl transition-colors"
+                  className="px-4 py-3 text-base font-medium text-[#FAF7F2]/90 hover:text-[#F8BE2C] hover:bg-white/5 rounded-xl transition-colors"
                 >
                   {link.label}
                 </a>
@@ -117,7 +117,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenWhatsApp }) => {
                   setMobileOpen(false);
                   onOpenWhatsApp();
                 }}
-                className="mt-2 w-full py-3.5 px-5 text-base font-semibold text-white bg-[#EA5948] hover:bg-[#D84736] rounded-full transition-colors cursor-pointer"
+                className="mt-2 w-full py-3.5 px-5 text-base font-semibold text-white bg-[#EE5B4E] hover:bg-[#DC483B] rounded-full transition-colors cursor-pointer"
               >
                 Agendar pelo WhatsApp
               </button>

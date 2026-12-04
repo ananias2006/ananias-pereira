@@ -5,6 +5,7 @@ interface WaveDividerProps {
   flip?: boolean;
   className?: string;
   accentLayer?: boolean;
+  accentColor?: string;
 }
 
 export const WaveDivider: React.FC<WaveDividerProps> = ({
@@ -12,6 +13,7 @@ export const WaveDivider: React.FC<WaveDividerProps> = ({
   flip = false,
   className = '',
   accentLayer = false,
+  accentColor = '#F8BE2C',
 }) => {
   return (
     <div
@@ -28,8 +30,8 @@ export const WaveDivider: React.FC<WaveDividerProps> = ({
         {accentLayer && (
           <path
             d="M0,44 C260,92 520,8 820,48 C1080,82 1280,26 1440,52 L1440,96 L0,96 Z"
-            fill="#F5C33B"
-            fillOpacity="0.88"
+            fill={accentColor}
+            fillOpacity="0.9"
           />
         )}
         <path
