@@ -15,20 +15,6 @@ interface MomentItem {
 
 const MOMENTS: MomentItem[] = [
   {
-    id: 'm1',
-    caption: 'Carinho em dose dupla na área externa',
-    type: 'image',
-    src: MEDIA_ASSETS.realCaretakerGroup,
-    aspect: 'w-[280px] sm:w-[340px] h-[360px] sm:h-[420px]',
-  },
-  {
-    id: 'm3',
-    caption: 'Beijo carinhoso depois das brincadeiras',
-    type: 'image',
-    src: MEDIA_ASSETS.realBorderCollieKiss,
-    aspect: 'w-[280px] sm:w-[340px] h-[360px] sm:h-[420px]',
-  },
-  {
     id: 'm4',
     caption: 'Corrida feliz no gramado ensolarado',
     type: 'image',
@@ -53,7 +39,8 @@ const MOMENTS: MomentItem[] = [
 
 export const MomentsSection: React.FC = () => {
   const [isPaused, setIsPaused] = useState(false);
-  const trackItems = [...MOMENTS, ...MOMENTS];
+  const halfTrack = [...MOMENTS, ...MOMENTS];
+  const trackItems = [...halfTrack, ...halfTrack];
 
   return (
     <section
